@@ -29,12 +29,12 @@ The following parameters are available for `has_viewer`:
 Within the view partial (`partial` parameter of `has_viewer`), the following
 instance variables are available:
  - `@userfile`: Userfile to display the contents of. Note that, in some special cases,
- this userfile might be missing some cache and/or data provider related attributes.
- Check for their presence (`@userfile.respond_to?(:some_cache_method)` first.
+   this userfile might be missing some cache and/or data provider related attributes.
+   Check for their presence (`@userfile.respond_to?(:some_cache_method)` first.
  - `@page_type`: Type of CBRAIN page the viewer is to be rendered in. The possible
- values are:
+   values are:
    * `:full`: An empty CBRAIN page with headers. This page type will only occur
-   if `full_page?` is set (`@page_type` will be `:bare` otherwise).
+      if `full_page?` is set (`@page_type` will be `:bare` otherwise).
    * `:show`: The userfile show page's content box.
    * `:bare`: A completely empty HTML page.
 
