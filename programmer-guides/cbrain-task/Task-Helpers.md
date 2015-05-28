@@ -157,6 +157,7 @@ proper bourreau functionality of a CbrainTask.
 | #safe_mkdir                 |                    |
 | #safe_symlink               |                    |
 | #safe_userfile_find_or_new  |                    |
+| #make_available             |                    |
 | #path_is_in_workdir?        |                    |
 | #tool_config_system         |                    |
 
